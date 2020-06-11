@@ -1,0 +1,171 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
+		<head>
+		<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+		<meta name="keywords" content=""/>
+		<meta name="description" content=""/>
+		<title>Sharkfest‘14 • Wireshark Developer and User Conference • June 16th - 20th, 2014 • Dominican University</title>
+		<script src="js/jquery-1.3.2.min.js" type="text/javascript"></script>
+		<script src="js/cufon-yui.js" type="text/javascript"></script>
+		<script src="js/font.js" type="text/javascript"></script>
+		<script src="js/font.js" type="text/javascript"></script>
+		<link rel="stylesheet" type="text/css" href="js/jquery.ad-gallery.css">
+		<script type="text/javascript" src="js/jquery.ad-gallery.js"></script>
+		<script type="text/javascript">
+		$(document).ready(function() {
+   var galleries = $('.ad-gallery').adGallery();
+	$('#switch-effect').change(
+      function() {
+        galleries[0].settings.effect = $(this).val();
+        return false;
+      });
+	
+    $('#toggle-slideshow').click(
+      function() {
+        galleries[0].slideshow.toggle();
+        return false;
+      });
+  });
+  </script>
+  <script type="text/javascript">
+			$(document).ready(function(){
+				Cufon.replace('#header #primary-nav a', {fontFamily:'HelveticaNeueCndBold', hover: 'true', textShadow:'1px 1px #000000'});
+				Cufon.replace('#header .seeMapLink', {fontFamily:'HelveticaNeueCndBold', hover: 'true'});
+				
+				// accordion
+				try{
+					$('.accordion .head').click(function() {
+						if( $(this).next().is(":visible") ){
+							$(this).removeClass('open');
+							$(this).find('span').text('+');
+						}
+						else {
+							$(this).addClass('open');
+							$(this).find('span').text('-');
+						};
+						$(this).next().toggle('slow');
+						return false;
+					}).next().hide();
+					$('.accordion .content:first').show();
+				}catch(e){};
+			});
+		</script>
+		<link type="text/css" rel="Stylesheet" media="screen" href="style14.css" title="screen"/>
+		</head>
+		<body class="page bootcamp">
+        <div id="wrapper">
+          <div id="header"> 
+            <!--START Include Header -->
+            <?php include($_SERVER[DOCUMENT_ROOT] . "/header14.html"); ?>
+            <!--END Include Header --> 
+          </div>
+          <div id="main">
+            <h1>BOOTCAMP ’14 – June 19-21, 2014 Dominican University</h1>
+            <p>This three-day boot camp class focuses on the key areas covered in the most current version of the Wireshark Certified Network Analyst Exam (WCNA102.1). Students will review these key areas through labs, lecture, and sample open-grading exams. </p>
+            <p><strong>Bootcamp has reached capacity. If you are interested in attending a future WCNA Bootcamp, please contact <a href="mailto:brenda@chappellu.com" title="Boot camp waiting list">Brenda Cardinal</a> for information.</strong>
+            </p>
+            <div class="accordion">
+              <h2 class="head"><span>+</span> Bootcamp Overview</h2>
+              <div class="content">
+                <div class="block">
+                  <p><strong>Wireshark Certified Network Analyst Boot Camp — Know Your Stuff!</strong></p>
+                  <p>BYOL (Bring Your Own Laptop)<br />
+                    Instructor: Laura Chappell </p>
+                  <p><strong><a href="documents/Wireshark_Certified_Network_Analyst_Bootcamp_Course_020513.pdf">Full Course Description »</a></strong></p>
+                  <p>In this intense 3-day boot camp class, Laura reviews each topic listed on the Wireshark Certified Network Analyst Exam (WCNA) Certification InfoPak (July&nbsp;2012; <a href="http://www.wiresharktraining.com/certification">www.wiresharktraining.com/certification</a>) and focuses on topics designated as &ldquo;key&rdquo; for the certification exam. <br />
+                    To ensure competency, candidates will take self-graded practice exams and perform practice exercises throughout the course. Students must have Wireshark 1.8.x loaded on their laptops (DVD drive required) to participate in practice exercises. </p>
+                  <p><strong>Suggested prerequisite knowledge/skills</strong></strong>: Candidates should be comfortable with basic Wireshark functions and TCP/IP devices and configurations. The course is fast paced and we will not spend extensive time reviewing each topic. All access pass 1-year subscriptions are provided for follow-up training after the WCNA boot camp. </p>
+                  <p><strong>Training exercises include the following topics:</strong></p>
+                  <ul>
+                    <li>Performing key Wireshark functions</li>
+                    <li>Analysis of various TCP/IP network communications</li>
+                    <li>Troubleshooting the most common cause of network problems</li>
+                    <li>Detecting network security breaches and reconnaissance processes</li>
+                  </ul>
+                  <p><strong>Worth over $1,000, the following items are provided to each candidate in this course:</strong></p>
+                  <ul>
+                    <li>Book: <em>Wireshark Network Analysis: the Official Wireshark Certified Network Analyst Study Guide</em></li>
+                    <li>All access pass 1-year subscription: Access to the 2013 WCNA online training and more</li>
+                    <li>Coupon: WCNA exam voucher (Kryterion/WebAssessor)</li>
+                  </ul>
+                </div>
+              </div>
+              <h2 class="head"><span>+</span> Bootcamp Agenda</h2>
+              <div class="content">
+                <div class="block">
+                  <p><strong><a href="documents/Wireshark_Certified_Network_Analyst_Bootcamp_Course_020513.pdf">Full Course Description »</a></strong></p>
+                  <h3>Day One (June 19, 2013): Key Topics in Sections 1-11</h3>
+                  <p>Section 1: Network Analysis Overview<br>
+                    Section 2: Introduction to Wireshark<br>
+                    Section 3: Capture Traffic<br>
+                    Section 4: Create and Apply Capture Filters<br>
+                    Section 5: Define Global and Personal Preferences<br>
+                    Section 6: Colorize Traffic<br>
+                    Section 7: Define Time Values and Interpret Summaries<br>
+                    Section 8: Interpret Basic Trace File Statistics<br>
+                    Section 9: Create and Apply Display Filters<br>
+                    Section 10: Follow Streams and Reassemble Data<br>
+                    Section 11: Customize Wireshark Profiles</p>
+                  <h3>Day Two (June 20, 2013) : Key Topics in Sections 12-22</h3>
+                  <p>Section 12: Annotate, Save, Export and Print Packets<br>
+                    Section 13: Use Wireshark's Expert System<br>
+                    Section 14: TCP/IP Analysis Overview<br>
+                    Section 15: Analyze Domain Name System (DNS) Traffic<br>
+                    Section 16: Analyze Address Resolution Protocol (ARP) Traffic<br>
+                    Section 17: Analyze Internet Protocol (IPv4/IPv6) Traffic<br>
+                    Section 18: Analyze Internet Control Message Protocol (ICMPv4/ICMPv6) Traffic<br>
+                    Section 19: Analyze User Datagram Protocol (UDP) Traffic<br>
+                    Section 20: Analyze Transmission Control Protocol (TCP) Traffic<br>
+                    Section 21: Graph IO Rates and TCP Trends<br>
+                    Section 22: Analyze Dynamic Host Configuration Protocol (DHCPv4/DHCPv6) Traffic</p>
+                  <h3>Day Three (June 21, 2013) : Key Topics in Sections 23-33</h3>
+                  <p>Section 23: Analyze Hypertext Transfer Protocol (HTTP) Traffic<br>
+                    Section 24: Analyze File Transfer Protocol (FTP) Traffic<br>
+                    Section 25: Analyze Email Traffic<br>
+                    Section 26: Introduction to 802.11 (WLAN) Analysis<br>
+                    Section 27: Voice over IP (VoIP) Analysis Fundamentals<br>
+                    Section 28: Baseline &quot;Normal&quot; Traffic Patterns<br>
+                    Section 29: Find the Top Causes of Performance Problems<br>
+                    Section 30: Network Forensics Overview<br>
+                    Section 31: Detect Scanning and Discovery Processes<br>
+                    Section 32: Analyze Suspect Traffic<br>
+                    Section 33: Effective Use of Command-Line Tools</p>
+                </div>
+              </div>
+              <h2 class="head"><span>+</span> Reasons to Attend Bootcamp</h2>
+              <div class="content">
+                <p>Successful completion of the Wireshark Certified Network Analyst Exam indicates you have the knowledge required to capture network traffic, analyze the results, and identify various anomalies related to performance or security issues.</p>
+              </div>
+            </div>
+            <!-- END .accordion --> 
+            
+          </div>
+          <!-- END #main -->
+          <div id="aside">
+			  
+			   <?php include($_SERVER[DOCUMENT_ROOT] . "/gallery.html"); ?>          
+			   </div>
+          <!-- END #aside -->
+          <div id="footer"> 
+            
+            <!--START Include Footer -->
+            <?php include($_SERVER[DOCUMENT_ROOT] . "/footer14.html"); ?>
+            <!--END Include Footer -->
+            <div class="end"></div>
+          </div>
+          <!-- END #footer --> 
+        </div>
+        <!-- END #wrapper --> 
+
+        <!--Google Analytics Code --> 
+        <script type="text/javascript">
+var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
+document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+</script> 
+        <script type="text/javascript">
+var pageTracker = _gat._getTracker("UA-605389-5");
+pageTracker._setDomainName("none");
+pageTracker._trackPageview();
+</script>
+</body>
+</html>
