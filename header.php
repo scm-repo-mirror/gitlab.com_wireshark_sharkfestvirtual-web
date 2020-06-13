@@ -84,7 +84,7 @@
                         </li> -->
                         <li>
                             <div class="header-button-front">
-                                <!-- <a class="header-button" target="_blank" href="https://cvent.me/Kb7b5W"><h4>Register Now</h4></a> -->
+                                <a class="header-button" target="_blank" href="/register"><h4>Register Now</h4></a>
                             </div>
                         </li>
                         

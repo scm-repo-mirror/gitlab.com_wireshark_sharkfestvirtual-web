@@ -2,13 +2,16 @@
 
     <div class="container grid-container" id="main-container">
         <div class="background-image">
-            <h3>Join us for SharkFest'20 Virtual this October 12-16!</h3>
+            <h3>Join us for SharkFest'20 Virtual this October 12-16!<br>
+                <a class="front-button" href="/register"><h4>Register Now</h4></a>
+            </h3>
+            
         </div>
         <div class="row grid-row">
             <div class="col-xs-12 col-centered index-text">
                 
                 <div class="reg-button-front">
-                    <!-- <a class="front-button" href="https://cvent.me/Kb7b5W"><h4>Register Now</h4></a> -->
+                    <!-- <a class="front-button" href="/register"><h4>Register Now</h4></a> -->
                 </div>
             </div>
         </div>
@@ -34,17 +37,11 @@
                         <div class="reg-homepage">
                             <div class="grid-cell">
                                 <h2>Registration is now open!</h2>
-                                <p>Register before 4/17/20 for an early bird discount.</p>
-                                <!-- <p>Register now for available seats:
-                                </p>
-
-                                <p> • <a href="register#headingThree">Wireshark Analysis Foundations Pre-Conference Class</a> (June 8th-10th)<br>
-
-                                • <a href="register#headingFour">Hunt Like a Shark Pre-Conference Class</a> (June 8th-10th)<br>
-
-                                • <a href="register#headingTwo">SharkFest Conference</a> (June 10th-13th)</p>
-
-                                <p>We hope to see you at UC Berkeley to celebrate the 12th annual SharkFest US with us!</p> -->
+                                <p>Register now for available seats:</p>
+                                <p> • <a href="register#headingThree">Troubleshooting with Wireshark Pre-Conference Class</a> (Oct 12th-13th)<br>
+                                • <a href="register#headingFour">Wireshark Profiles Pre-Conference Class</a> (Oct 14th)<br>
+                                • <a href="register#headingFive">SSL/TLS Troubleshooting Pre-Conference Class</a> (Oct 14th)<br>
+                                • <a href="register#headingTwo">SharkFest Conference</a> (Oct 15th-16th)</p>
                             </div>
                             <div class="retro-image">
                                 
@@ -72,7 +69,7 @@
                             </div>
                         </div>
                         <div class="about-button">
-                            <a class="" href="retrospective"><h4>Travel Back Now</h4></a>
+                            <a class="" href="https://sharkfestus.wireshark.org/retrospective"><h4>Travel Back Now</h4></a>
                         </div>
                     </div>  
                 </div>

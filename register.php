@@ -6,9 +6,9 @@
 	<div class="col-lg-7 col-centered index-text">
 	    <h3>Don’t miss out on this opportunity to learn with the best and meet hundreds of your peers!<br></h3>
 	    <div class="">
-	        <!-- <a class="front-button" href="https://cvent.me/Kb7b5W"><h4>Register</h4></a> -->
+			<a target="_blank" class="front-button" href="https://cvent.me/87ebqv"><h4>US Registration</h4></a>
+			<a target="_blank" class="front-button" href="https://cvent.me/NVgExR"><h4>EU Registration</h4></a>
 	    </div>
-	    <h3>Check back soon for the registration link</h3>
 	</div>
 </div>
 <div class="container">
