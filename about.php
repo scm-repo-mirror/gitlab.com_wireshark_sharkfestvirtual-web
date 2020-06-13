@@ -40,7 +40,7 @@
                     <div class="col-xs-12 background-blue front-column1 about-cell">
                         <img src="img/small-jasper.jpg">
                         <div class="grid-cell">
-                            <p>Registration is now open!</p>
+                            <p><a style="color: white" href="/register">Registration is now open!</a></p>
                         </div>
                         <div class="about-button">
                             <a class="" href="register"><h4>Learn More</h4></a>

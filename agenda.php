@@ -255,6 +255,9 @@
 									<tr>
 										<th>9:30am - 10:30am</th>
 										<th><img src="img/littlefin.png">
+										<img src="img/littlefin.png">
+										<img src="img/littlefin.png">
+										<img src="img/littlefin.png">
 											<h4>02: Back to the Packet Trenches</h4>
 											<p>Instructor: <a href="bios/hansang-bae">Hansang Bae</a></p>
 										</th>
@@ -343,7 +346,7 @@
 								<th>9:30am - 10:30am</th>
 								<th><img src="img/littlefin.png">
 								<img src="img/littlefin.png">
-									<h4>13: Dissection Session TBA</h4>
+									<h4>13: Dissector Session TBA</h4>
 									<p>Instructor: <a href="bios/roland-knall">Roland Knall</a></p>
 								</th>
 							</tr>
