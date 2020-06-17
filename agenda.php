@@ -5,7 +5,7 @@
 	<div class="col-lg-7 col-centered index-text">
 	    <div class="">
 	        <a class="front-button" href="assets/SharkFest20Agenda.pdf"><h4>Conference Agenda PDF</h4></a>
-	        <!-- <h3>Full Conference Abstracts/Bios Coming Soon</h3> -->
+	        <h4>Please note that SharkFest'20 Virtual pre-conference class and sessions times are Pacific Daylight Time.</h4>
 	    </div>
 	</div>
 </div>

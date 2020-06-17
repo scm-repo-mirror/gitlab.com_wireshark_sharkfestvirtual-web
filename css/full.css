@@ -506,7 +506,7 @@ letter-spacing: -.5px;}
 
 .reg-background-image {background-image: url('../img/sf19us/devs-background.jpg'); background-size: cover; padding: 180px;}
 .reg-row {padding: 40px; margin-right: 0px; margin-left: 0px;}
-.reg-row h4 {font-family: 'helvetica';}
+.reg-row h4 {font-family: 'helvetica'; margin-top: 20px;}
 
 .img-fluid {height: auto; max-width: 100%;}
 
@@ -900,7 +900,7 @@ background-position-y: -43px; background-repeat: no-repeat; }
 .agenda-background-image {background-image: url('../img/sf19us/agenda-background.jpg'); background-size: cover; 
                       padding: 180px;}
 
-.agenda-container {padding: 30px;}
+.agenda-container {padding: 30px; padding-top: 0px;}
 
 .table-responsive > .table > tbody > tr > th:first-child {max-width: 160px; min-width: 140px;}
 

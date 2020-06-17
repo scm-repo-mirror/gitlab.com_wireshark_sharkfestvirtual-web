@@ -8,7 +8,8 @@
 	    <div class="">
 			<a target="_blank" class="front-button" href="https://cvent.me/87ebqv"><h4>US Registration</h4></a>
 			<a target="_blank" class="front-button" href="https://cvent.me/NVgExR"><h4>EU Registration</h4></a>
-	    </div>
+		</div>
+		<h4>Please note that SharkFest'20 Virtual pre-conference class and sessions times are Pacific Daylight Time.</h4>
 	</div>
 </div>
 <div class="container">
