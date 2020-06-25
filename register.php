@@ -4,10 +4,10 @@
 </div>
 <div class="row grid-row reg-row">
 	<div class="col-lg-7 col-centered index-text">
-	    <h3>Don’t miss out on this opportunity to learn with the best and meet hundreds of your peers!<br></h3>
+	    <h3>SharkFest'20 Virtual is now sold out.  You can register to be placed on the Waiting List.<br>
+			<strong>There are seats available for the pre-conference classes.  Register for one of these classes now!</strong><br></h3>
 	    <div class="">
-			<a target="_blank" class="front-button" href="https://cvent.me/87ebqv"><h4>US Registration</h4></a>
-			<a target="_blank" class="front-button" href="https://cvent.me/NVgExR"><h4>EU Registration</h4></a>
+			<a target="_blank" class="front-button" href="https://cvent.me/Yg5oZ5"><h4>Pre-Conference Registration</h4></a>
 		</div>
 		<h4>Please note that SharkFest'20 Virtual pre-conference class and sessions times are Pacific Daylight Time.</h4>
 	</div>
