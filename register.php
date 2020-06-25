@@ -4,8 +4,8 @@
 </div>
 <div class="row grid-row reg-row">
 	<div class="col-lg-7 col-centered index-text">
-	    <h3>SharkFest'20 Virtual is now sold out.  You can register to be placed on the Waiting List.<br>
-			<strong>There are seats available for the pre-conference classes.  Register for one of these classes now!</strong><br></h3>
+	    <h4>SharkFest'20 Virtual is now sold out.  You can register to be placed on the Waiting List.<br>
+			<strong>There are seats available for the pre-conference classes.  Register for one of these classes now!</strong><br></h4>
 	    <div class="">
 			<a target="_blank" class="front-button" href="https://cvent.me/Yg5oZ5"><h4>Pre-Conference Registration</h4></a>
 		</div>
