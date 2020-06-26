@@ -56,14 +56,14 @@
 			    </tr>
 				<tr>
 			      <th>Pre-Conference Class I + Pre-Conference Class II</th>
-			      <td class="td-centered">$1,190 (€1,060)</td>
-			      <td class="td-centered">$1,290 (€1,160)</td>
+			      <td class="td-centered">$1,190</td>
+			      <td class="td-centered">$1,290</td>
 			      <td class="td-centered"></td> 
 			    </tr>
 				<tr>
 			      <th>Pre-Conference Class I + Pre-Conference Class III</th>
-			      <td class="td-centered">$1,190 (€1,060)</td>
-			      <td class="td-centered">$1,290 (€1,160)</td>
+			      <td class="td-centered">$1,190</td>
+			      <td class="td-centered">$1,290</td>
 			      <td class="td-centered"></td> 
 			    </tr>
 			  </tbody>
