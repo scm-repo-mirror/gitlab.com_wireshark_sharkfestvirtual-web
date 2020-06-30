@@ -5,7 +5,8 @@
 <div class="row grid-row reg-row">
 	<div class="col-lg-7 col-centered index-text">
 	    <h4>SharkFest'20 Virtual is now sold out.  You can register to be placed on the Waiting List.<br>
-			<strong>There are seats available for the pre-conference classes.  Register for one of these classes now!</strong><br></h4>
+			<strong>There are seats available for the pre-conference classes.  Register for one of these classes now!</strong><br>
+			<strong style="color: red">Please note that priority SharkFest registration will be given to people registered for the Pre-Conference classes.<br></strong></h4><br>
 	    <div class="">
 			<a target="_blank" class="front-button" href="https://cvent.me/87ebqv"><h4>SharkFest Waiting List</h4></a>
 			<a target="_blank" class="front-button" href="https://cvent.me/Yg5oZ5"><h4>Pre-Conference Registration</h4></a>
