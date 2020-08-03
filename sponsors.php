@@ -21,12 +21,6 @@
                     </div>
                 <h2 class="lower-sponsor-header" style="">Angel Shark Sponsor</h2>
                     <div class="col-lg-12 clear-both sponsor-margin-top sponsor-padding-bottom">
-                        <a target="_blank" href="https://www.dualcomm.com/">
-                            <img src="img/sponsors/dualcomm-white.png" />
-                        </a>
-                        <p><strong>Dualcomm Technology, Inc</strong>. was incorporated in 2005 and is located in the Silicon Valley, California. We started our business by providing electronic board/system design and engineering services for companies in the Silicon Valley.  A couple of years later, we started designing and building our own products for networking applications. Our customers are often impressed by the unique and innovative features of our products as well as the affordability and reliability of our products.</p>
-                    </div>
-                    <div class="col-lg-12 clear-both sponsor-margin-top sponsor-padding-bottom">
                             <a target="_blank" href="https://fmad.io/">
                                 <img src="img/sponsors/fmadio.jpg" />
                             </a>
