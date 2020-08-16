@@ -33,7 +33,7 @@
 			    </tr>-->
 			    <tr>
 			      <th>SharkFest Conference Only (Oct 15-16)</th>
-			      <td class="td-centered">FREE</td>
+			      <!-- <td class="td-centered">FREE</td> -->
 			      <td class="td-centered">FREE</td>
 			      <td class="td-centered"></td>			      
 			    </tr>
