@@ -192,9 +192,9 @@
 									</tr>
 									<tr>
 										<th>11:00am - 12:00pm</th>
-										<th><img src="img/littlefin.png">		
-											<h4>03: Packet Command Line Foo</h4>
-											<p>Instructor: <a href="bios/christian-landstrom">Christian Landstrom</a></p>
+										<th><img src="img/littlefin.png"><img src="img/littlefin.png">	
+											<h4>03: IPv6 security assessment tools (aka IPv6 hacking tools)</h4>
+											<p>Instructor: <a href="bios/jeff-carrell">Jeff Carrell</a></p>
 										</th>
 									</tr> 
 									<tr>
@@ -202,22 +202,25 @@
 										<th><h4>Q & A</h4></th>
 									</tr>
 									<tr>
-										<th>12:30pm - 1:30pm</th>
+										<th>12:15pm - 12:45pm</th>
+										<th><h4>Lunch</h4></th>
+									</tr>
+									<tr>
+										<th>12:45pm - 1:45pm</th>
 										<th><img src="img/littlefin.png">
-										<img src="img/littlefin.png">
-											<h4>05: IPv6 Security Assessment Tools (aka IPv6 Hacking Tools)</h4>
-											<p>Instructor: <a href="bios/jeff-carrell">Jeff Carrell</a></p>
+											<h4>05: Kismet and Wireless Security 101</h4>
+											<p>Instructor: <a href="bios/mike-kershaw">Mike Kershaw</a></p>
 										</th>
 									</tr>
 									<tr>
-										<th>1:30pm - 1:45pm</th>
+										<th>1:45pm - 2:00pm</th>
 										<th><h4>Q & A</h4></th>
 									</tr>
 									<tr>
 										<th>2:00pm - 3:00pm</th>
 										<th><img src="img/littlefin.png">
-											<h4>07: Kismet and Wireless Security 101 </h4>
-											<p>Instructor: <a href="bios/mike-kershaw">Mike Kershaw</a></p>
+											<h4>07: TLS encryption and decryption: What every IT engineer should know about TLS</h4>
+											<p>Instructor: <a href="bios/ross-bagurdes">Ross Bagurdes</a></p>
 										</th>
 									</tr> 
 									<tr>
@@ -227,8 +230,8 @@
 									<tr>
 										<th>3:30pm - 4:30pm</th>
 										<th><img src="img/littlefin.png">
-											<h4>09: TLS encryption and decryption: What every IT engineer should know about TLS</h4>
-											<p>Instructor: <a href="bios/ross-bagurdes">Ross Bagurdes</a></p>					
+											<h4>09: Troubleshooting Cloud Network Outages</h4>
+											<p>Instructor: <a href="bios/chris-hull">Chris Hull</a></p>				
 										</th>
 									</tr>
 									<tr>
@@ -237,9 +240,9 @@
 									</tr>
 									<tr>
 										<th>5:00pm - 6:00pm</th>
-										<th><img src="img/littlefin.png">
-											<h4>11: Troubleshooting Cloud Network Outages</h4>
-											<p>Instructor: <a href="bios/chris-hull">Chris Hull</a></p>
+										<th><img src="img/littlefin.png"><img src="img/littlefin.png">
+											<h4>11: Automation TIPS & tricks Using Wireshark/tshark in Windows</h4>
+											<p>Instructor: <a href="bios/megumi-takeshita">Megumi Takeshita</a></p>
 										</th>
 									</tr>
 									<tr>
@@ -257,9 +260,8 @@
 										<th><img src="img/littlefin.png">
 										<img src="img/littlefin.png">
 										<img src="img/littlefin.png">
-										<img src="img/littlefin.png">
-											<h4>02: Back to the Packet Trenches</h4>
-											<p>Instructor: <a href="bios/hansang-bae">Hansang Bae</a></p>
+											<h4>02: Going down the retransmission hole</h4>
+											<p>Instructor: <a href="bios/sake-blok">Sake Blok</a></p>
 										</th>
 									</tr>
 									<tr>
@@ -270,8 +272,8 @@
 										<th>11:00am - 12:00pm</th>
 										<th><img src="img/littlefin.png">
 											<img src="img/littlefin.png">		
-											<h4>04: Trace File Case Files - How to Analyze Network Issues 101</h4>
-											<p>Instructor: <a href="bios/jasper-bongertz">Jasper Bongertz</a></p>
+											<h4>04: Improving packet capture in the DPDK</h4>
+											<p>Instructor: <a href="bios/jasper-bongertz">Stephen Hemminger</a></p>
 										</th>
 									</tr> 
 									<tr>
@@ -279,24 +281,31 @@
 										<th><h4>Q & A</h4></th>
 									</tr>
 									<tr>
-										<th>12:30pm - 1:30pm</th>
-										<th><img src="img/littlefin.png">
-											<h4>06: Why an Enterprise Visibility Platform is critical for effective Packet Analysis?</h4>
-											<p>Instructor: <a href="bios/keval-shah">Keval Shah</a></p>
-										</th>
+										<th>12:15pm - 12:45pm</th>
+										<th><h4>Lunch</h4></th>
 									</tr>
 									<tr>
-										<th>1:30pm - 1:45pm</th>
+										<th>12:45pm - 1:45pm</th>
+										<th><img src="img/littlefin.png">
+										<img src="img/littlefin.png">
+										<img src="img/littlefin.png">
+										<img src="img/littlefin.png">
+											<h4>06: Back to the Packet Trenches</h4>
+											<p>Instructor: <a href="bios/hansang-bae">Hansang Bae</a></p>
+										</th>
+									</tr>
+									
+									<tr>
+										<th>1:45pm - 2:00pm</th>
 										<th><h4>Q & A</h4></th>
 									</tr>
 									<tr>
 										<th>2:00pm - 3:00pm</th>
 										<th><img src="img/littlefin.png">
-										<img src="img/littlefin.png">
-											<h4>08: TCP SACK overview & impact on performance (subject to change)</h4>
-											<p>Instructor: <a href="bios/john-pittle">John Pittle</a></p>
+											<h4>08: Why an Enterprise Visibility Platform is critical for effective Packet Analysis?</h4>
+											<p>Instructor: <a href="bios/keval-shah">Keval Shah</a></p>
 										</th>
-									</tr> 
+									</tr>
 									<tr>
 										<th>3:00pm - 3:15pm</th>
 										<th><h4>Q & A</h4></th>
@@ -304,10 +313,11 @@
 									<tr>
 										<th>3:30pm - 4:30pm</th>
 										<th><img src="img/littlefin.png">
-											<h4>10: How Long is a Packet? And Does it Really Matter?</h4>
-											<p>Instructor: <a href="bios/stephen-donnelly">Dr. Stephen Donnelly</a></p>					
+										<img src="img/littlefin.png">
+											<h4>10: TCP SACK overview & impact on performance (subject to change)</h4>
+											<p>Instructor: <a href="bios/john-pittle">John Pittle</a></p>
 										</th>
-									</tr>
+									</tr> 
 									<tr>
 										<th>4:30pm - 4:45pm</th>
 										<th><h4>Q & A</h4></th>
@@ -315,8 +325,8 @@
 									<tr>
 										<th>5:00pm - 6:00pm</th>
 										<th><img src="img/littlefin.png">
-											<h4>12: Analyzing 802.11 Powersave Mechanisms with Wireshark</h4>
-											<p>Instructor: <a href="bios/george-cragg">George Cragg</a></p>
+											<h4>12: How Long is a Packet? And Does it Really Matter?</h4>
+											<p>Instructor: <a href="bios/stephen-donnelly">Dr. Stephen Donnelly</a></p>					
 										</th>
 									</tr>
 									<tr>
@@ -340,7 +350,7 @@
 						<tbody>
 							<tr>
 								<th>8:00am - 9:00am</th>
-								<th><h4>Keynote TBA</h4></th>
+								<th><h4>Kenote: Vern Paxson, Professor of EECS, UC Berkeley/ Chief Scientist, Corelight, Inc.</h4></th>
 							</tr>
 							<tr>
 								<th>9:30am - 10:30am</th>
@@ -367,7 +377,11 @@
 								<th><h4>Q & A</h4></th>
 							</tr>
 							<tr>
-								<th>12:30pm - 1:30pm</th>
+								<th>12:15pm - 12:45pm</th>
+								<th><h4>Lunch</h4></th>
+							</tr>
+							<tr>
+								<th>12:45pm - 1:45pm</th>
 								<th><img src="img/littlefin.png">
 								<img src="img/littlefin.png">
 									<h4>17: Analyzing Honeypot Traffic</h4>
@@ -375,7 +389,7 @@
 								</th>
 							</tr>
 							<tr>
-								<th>1:30pm - 1:45pm</th>
+								<th>1:45pm - 2:00pm</th>
 								<th><h4>Q & A</h4></th>
 							</tr>
 							<tr>
@@ -394,8 +408,8 @@
 								<th>3:30pm - 4:30pm</th>
 								<th><img src="img/littlefin.png">
 								<img src="img/littlefin.png">
-									<h4>21: TBA</h4>
-									<p>Instructor: <a href="bios/kary-rogers">Kary Rogers</a></p>					
+									<h4>21: Ostinato - craft packets, generate traffic</h4>
+									<p>Instructor: <a href="bios/srivats">Srivats P</a></p>					
 								</th>
 							</tr>
 							<tr>
@@ -407,7 +421,7 @@
 								<th><img src="img/littlefin.png">
 								<img src="img/littlefin.png">
 									<h4>23: TBA</h4>
-									<p>Instructor: <a href="#">TBA</a></p>
+									<p>Instructor: <a href="bios/kary-rogers">Kary Rogers</a></p>
 								</th>
 							</tr>
 							<tr>
@@ -423,9 +437,8 @@
 									<tr>
 										<th>9:30am - 10:30am</th>
 										<th><img src="img/littlefin.png">
-										<img src="img/littlefin.png">
-											<h4>14: The Packet Doctors are in! Packet trace examinations with the experts</h4>
-											<p>Instructors: Drs.<a href="bios/hansang-bae">Bae</a>, <a href="bios/sake-blok">Blok</a>, <a href="bios/jasper-bongertz">Bongertz</a> & <a href="bios/christian-landstrom">Landström</a></p>
+											<h4>14: USB Analysis 101</h4>
+											<p>Instructor: <a href="bios/tomasz-mon">Tomasz Mon</a></p>
 										</th>
 									</tr>
 									<tr>
@@ -434,9 +447,10 @@
 									</tr>
 									<tr>
 										<th>11:00am - 12:00pm</th>
-										<th><img src="img/littlefin.png">		
-											<h4>16: Intrusion Analysis and Threat Hunting with Suricata</h4>
-											<p>Instructors: <a href="bios/josh-stroschein">Josh Stroschein</a> and <a href="bios/jack-mott">Jack Mott</a></p>
+										<th><img src="img/littlefin.png">
+										<img src="img/littlefin.png">		
+											<h4>16: The Packet Doctors are in! Packet trace examinations with the experts</h4>
+											<p>Instructors: Drs.<a href="bios/hansang-bae">Bae</a>, <a href="bios/sake-blok">Blok</a>, <a href="bios/jasper-bongertz">Bongertz</a> & <a href="bios/christian-landstrom">Landström</a></p>
 										</th>
 									</tr> 
 									<tr>
@@ -444,22 +458,25 @@
 										<th><h4>Q & A</h4></th>
 									</tr>
 									<tr>
-										<th>12:30pm - 1:30pm</th>
+										<th>12:15pm - 12:45pm</th>
+										<th><h4>Lunch</h4></th>
+									</tr>
+									<tr>
+										<th>12:45pm - 1:45pm</th>
 										<th><img src="img/littlefin.png">
-											<h4>18: Practical Signature Development for Open Source IDS</h4>
-											<p>Instructor: <a href="bios/jason-williams">Jason Williams</a> and <a href="bios/jack-mott">Jack Mott</a></p>
+											<h4>18: Intrusion Analysis and Threat Hunting with Suricata</h4>
+											<p>Instructors: <a href="bios/josh-stroschein">Josh Stroschein</a> and <a href="bios/jack-mott">Jack Mott</a></p>
 										</th>
 									</tr>
 									<tr>
-										<th>1:30pm - 1:45pm</th>
+										<th>1:45pm - 2:00pm</th>
 										<th><h4>Q & A</h4></th>
 									</tr>
 									<tr>
 										<th>2:00pm - 3:00pm</th>
 										<th><img src="img/littlefin.png">
-										<img src="img/littlefin.png">
-											<h4>20: Enterprise packet capture using a distributed Wireshark environment</h4>
-											<p>Instructor: <a href="bios/erick-powell">Erick Powell</a></p>
+											<h4>20: Practical Signature Development for Open Source IDS</h4>
+											<p>Instructor: <a href="bios/jason-williams">Jason Williams</a> and <a href="bios/jack-mott">Jack Mott</a></p>
 										</th>
 									</tr> 
 									<tr>
@@ -468,9 +485,9 @@
 									</tr>
 									<tr>
 										<th>3:30pm - 4:30pm</th>
-										<th><img src="img/littlefin.png">
-											<h4>22: TBA</h4>
-											<p>Instructor: <a href="#">TBA</a></p>					
+										<th><img src="img/littlefin.png"><img src="img/littlefin.png">
+											<h4>22: Enterprise packet capture using a distributed Wireshark environment</h4>
+											<p>Instructor: <a href="bios/erick-powell.php">Erick Powell</a></p>					
 										</th>
 									</tr>
 									<tr>
@@ -479,9 +496,9 @@
 									</tr>
 									<tr>
 										<th>5:00pm - 6:00pm</th>
-										<th><img src="img/littlefin.png">
-											<h4>24: TBA</h4>
-											<p>Instructor: <a href="#">TBA</a></p>
+										<th><img src="img/littlefin.png"><img src="img/littlefin.png">
+											<h4>24: Analyzing 802.11 Powersave Mechanisms with Wireshark</h4>
+											<p>Instructor: <a href="bios/george-cragg.php">George Cragg</a></p>
 										</th>
 									</tr>
 									<tr>

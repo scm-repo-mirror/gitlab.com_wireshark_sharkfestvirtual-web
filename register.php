@@ -21,7 +21,7 @@
 			  <tbody>
 			    <tr class="thead-default">
 			      <th scope="row">Registration Fees</th>
-			      <th>Early Bird (Valid through July 31st)</th>
+			      <!-- <th>Early Bird (Valid through July 31st)</th> -->
 			      <a href=""><th>Standard (Valid August 1st)</th></a>
 			      <th></th>     
 			    </tr>
@@ -39,31 +39,31 @@
 			    </tr>
 			    <tr>
 			      <th>Pre-Conference Class I: Troubleshooting w/ Wireshark - Core Skills (Oct 12-13)</th>
-			      <td class="td-centered">$745 (€665)</td>
+			      <!-- <td class="td-centered">$745 (€665)</td> -->
 			      <td class="td-centered">$795 (€715)</td>
 			      <td class="td-centered"></td> 
 			    </tr>
 			    <tr>
 			      <th>Pre-Conference Class II: Wireshark Profiles - How to Analyze Trace Files Faster/Easier (Oct 14)</th>
-			      <td class="td-centered">$445 (€395)</td>
+			      <!-- <td class="td-centered">$445 (€395)</td> -->
 			      <td class="td-centered">$495 (€445)</td>
 			      <td class="td-centered"></td> 
 			    </tr>
 			    <tr>
 			      <th>Pre-Conference Class III: SSL/TLS troubleshooting with Wireshark (Oct 14)</th>
-			      <td class="td-centered">$445 (€395)</td>
+			      <!-- <td class="td-centered">$445 (€395)</td> -->
 			      <td class="td-centered">$495 (€445)</td>
 			      <td class="td-centered"></td> 
 			    </tr>
 				<tr>
 			      <th>Pre-Conference Class I + Pre-Conference Class II</th>
-			      <td class="td-centered">$1,190</td>
+			      <!-- <td class="td-centered">$1,190</td> -->
 			      <td class="td-centered">$1,290</td>
 			      <td class="td-centered"></td> 
 			    </tr>
 				<tr>
 			      <th>Pre-Conference Class I + Pre-Conference Class III</th>
-			      <td class="td-centered">$1,190</td>
+			      <!-- <td class="td-centered">$1,190</td> -->
 			      <td class="td-centered">$1,290</td>
 			      <td class="td-centered"></td> 
 			    </tr>
