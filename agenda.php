@@ -350,7 +350,7 @@
 						<tbody>
 							<tr>
 								<th>8:00am - 9:00am</th>
-								<th><h4>Kenote: Vern Paxson, Professor of EECS, UC Berkeley/ Chief Scientist, Corelight, Inc.</h4></th>
+								<th><h4>Keynote: Vern Paxson, Professor of EECS, UC Berkeley/ Chief Scientist, Corelight, Inc.</h4></th>
 							</tr>
 							<tr>
 								<th>9:30am - 10:30am</th>
