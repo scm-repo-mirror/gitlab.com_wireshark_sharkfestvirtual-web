@@ -46,7 +46,7 @@
 			    <tr>
 			      <th>Pre-Conference Class II: Wireshark Profiles - How to Analyze Trace Files Faster/Easier (Oct 14)</th>
 			      <!-- <td class="td-centered">$445 (€395)</td> -->
-			      <td class="td-centered">$49</td>5
+			      <td class="td-centered">$495</td>
 			      <td class="td-centered"></td> 
 			    </tr>
 			    <tr>
