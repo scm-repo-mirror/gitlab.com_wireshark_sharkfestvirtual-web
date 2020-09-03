@@ -450,7 +450,7 @@
 										<th><img src="img/littlefin.png">
 										<img src="img/littlefin.png">		
 											<h4>16: The Packet Doctors are in! Packet trace examinations with the experts</h4>
-											<p>Instructors: Drs.<a href="bios/hansang-bae">Bae</a>, <a href="bios/sake-blok">Blok</a>, <a href="bios/jasper-bongertz">Bongertz</a> & <a href="bios/christian-landstrom">Landström</a></p>
+											<p>Instructors: Drs. <a href="bios/hansang-bae">Bae</a>, <a href="bios/sake-blok">Blok</a>, <a href="bios/jasper-bongertz">Bongertz</a> & <a href="bios/christian-landstrom">Landström</a></p>
 										</th>
 									</tr> 
 									<tr>
