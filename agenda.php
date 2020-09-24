@@ -217,36 +217,36 @@
 										<th><h4>Q & A</h4></th>
 									</tr>
 									<tr>
-										<th>2:00pm - 3:00pm</th>
+										<th>2:15pm - 3:15pm</th>
 										<th><img src="img/littlefin.png">
 											<h4>07: TLS encryption and decryption: What every IT engineer should know about TLS</h4>
 											<p>Instructor: <a href="bios/ross-bagurdes">Ross Bagurdes</a></p>
 										</th>
 									</tr> 
 									<tr>
-										<th>3:00pm - 3:15pm</th>
+										<th>3:15pm - 3:30pm</th>
 										<th><h4>Q & A</h4></th>
 									</tr>
 									<tr>
-										<th>3:30pm - 4:30pm</th>
+										<th>3:45pm - 4:45pm</th>
 										<th><img src="img/littlefin.png">
 											<h4>09: Troubleshooting Cloud Network Outages</h4>
 											<p>Instructor: <a href="bios/chris-hull">Chris Hull</a></p>				
 										</th>
 									</tr>
 									<tr>
-										<th>4:30pm - 4:45pm</th>
+										<th>4:45pm - 5:00pm</th>
 										<th><h4>Q & A</h4></th>
 									</tr>
 									<tr>
-										<th>5:00pm - 6:00pm</th>
+										<th>5:15pm - 6:15pm</th>
 										<th><img src="img/littlefin.png"><img src="img/littlefin.png">
 											<h4>11: Automation TIPS & tricks Using Wireshark/tshark in Windows</h4>
 											<p>Instructor: <a href="bios/megumi-takeshita">Megumi Takeshita</a></p>
 										</th>
 									</tr>
 									<tr>
-										<th>6:00pm - 6:15pm</th>
+										<th>6:15pm - 6:30pm</th>
 										<th><h4>Q & A</h4></th>
 									</tr>
 								</tbody>
@@ -300,18 +300,18 @@
 										<th><h4>Q & A</h4></th>
 									</tr>
 									<tr>
-										<th>2:00pm - 3:00pm</th>
+										<th>2:15pm - 3:15pm</th>
 										<th><img src="img/littlefin.png">
 											<h4>08: Why an Enterprise Visibility Platform is critical for effective Packet Analysis?</h4>
 											<p>Instructor: <a href="bios/keval-shah">Keval Shah</a></p>
 										</th>
 									</tr>
 									<tr>
-										<th>3:00pm - 3:15pm</th>
+										<th>3:15pm - 3:30pm</th>
 										<th><h4>Q & A</h4></th>
 									</tr>
 									<tr>
-										<th>3:30pm - 4:30pm</th>
+										<th>3:45pm - 4:45pm</th>
 										<th><img src="img/littlefin.png">
 										<img src="img/littlefin.png">
 											<h4>10: TCP SACK overview & impact on performance (subject to change)</h4>
@@ -319,18 +319,18 @@
 										</th>
 									</tr> 
 									<tr>
-										<th>4:30pm - 4:45pm</th>
+										<th>4:45pm - 5:00pm</th>
 										<th><h4>Q & A</h4></th>
 									</tr>
 									<tr>
-										<th>5:00pm - 6:00pm</th>
+										<th>5:15pm - 6:15pm</th>
 										<th><img src="img/littlefin.png">
 											<h4>12: How Long is a Packet? And Does it Really Matter?</h4>
 											<p>Instructor: <a href="bios/stephen-donnelly">Dr. Stephen Donnelly</a></p>					
 										</th>
 									</tr>
 									<tr>
-										<th>6:00pm - 6:15pm</th>
+										<th>6:15pm - 6:30pm</th>
 										<th><h4>Q & A</h4></th>
 									</tr>
 								</tbody>
@@ -385,7 +385,7 @@
 								<th><img src="img/littlefin.png">
 								<img src="img/littlefin.png">
 									<h4>17: Analyzing Honeypot Traffic</h4>
-									<p>Instructor: <a href="bios/tom-peterson">Top Peterson</a></p>
+									<p>Instructor: <a href="bios/tom-peterson">Tom Peterson</a></p>
 								</th>
 							</tr>
 							<tr>
@@ -393,7 +393,7 @@
 								<th><h4>Q & A</h4></th>
 							</tr>
 							<tr>
-								<th>2:00pm - 3:00pm</th>
+								<th>2:15pm - 3:15pm</th>
 								<th><img src="img/littlefin.png">
 								<img src="img/littlefin.png">
 									<h4>19: The Other Protocols (used in LTE)</h4>
@@ -401,11 +401,11 @@
 								</th>
 							</tr> 
 							<tr>
-								<th>3:00pm - 3:15pm</th>
+								<th>3:15pm - 3:30pm</th>
 								<th><h4>Q & A</h4></th>
 							</tr>
 							<tr>
-								<th>3:30pm - 4:30pm</th>
+								<th>3:45pm - 4:45pm</th>
 								<th><img src="img/littlefin.png">
 								<img src="img/littlefin.png">
 									<h4>21: Ostinato - craft packets, generate traffic</h4>
@@ -413,19 +413,19 @@
 								</th>
 							</tr>
 							<tr>
-								<th>4:30pm - 4:45pm</th>
+								<th>4:45pm - 5:00pm</th>
 								<th><h4>Q & A</h4></th>
 							</tr>
 							<tr>
-								<th>5:00pm - 6:00pm</th>
+								<th>5:15pm - 6:15pm</th>
 								<th><img src="img/littlefin.png">
 								<img src="img/littlefin.png">
-									<h4>23: TBA</h4>
+									<h4>23: Solving Real World Case Studies</h4>
 									<p>Instructor: <a href="bios/kary-rogers">Kary Rogers</a></p>
 								</th>
 							</tr>
 							<tr>
-								<th>6:00pm - 6:15pm</th>
+								<th>6:15pm - 6:30pm</th>
 								<th><h4>Q & A</h4></th>
 							</tr>
 						</tbody>
@@ -473,36 +473,36 @@
 										<th><h4>Q & A</h4></th>
 									</tr>
 									<tr>
-										<th>2:00pm - 3:00pm</th>
+										<th>2:15pm - 3:15pm</th>
 										<th><img src="img/littlefin.png">
 											<h4>20: Practical Signature Development for Open Source IDS</h4>
 											<p>Instructor: <a href="bios/jason-williams">Jason Williams</a> and <a href="bios/jack-mott">Jack Mott</a></p>
 										</th>
 									</tr> 
 									<tr>
-										<th>3:00pm - 3:15pm</th>
+										<th>3:15pm - 3:30pm</th>
 										<th><h4>Q & A</h4></th>
 									</tr>
 									<tr>
-										<th>3:30pm - 4:30pm</th>
+										<th>3:45pm - 4:45pm</th>
 										<th><img src="img/littlefin.png"><img src="img/littlefin.png">
 											<h4>22: Enterprise packet capture using a distributed Wireshark environment</h4>
 											<p>Instructor: <a href="bios/erick-powell.php">Erick Powell</a></p>					
 										</th>
 									</tr>
 									<tr>
-										<th>4:30pm - 4:45pm</th>
+										<th>4:45pm - 5:00pm</th>
 										<th><h4>Q & A</h4></th>
 									</tr>
 									<tr>
-										<th>5:00pm - 6:00pm</th>
+										<th>5:15pm - 6:15pm</th>
 										<th><img src="img/littlefin.png"><img src="img/littlefin.png">
 											<h4>24: Analyzing 802.11 Powersave Mechanisms with Wireshark</h4>
 											<p>Instructor: <a href="bios/george-cragg.php">George Cragg</a></p>
 										</th>
 									</tr>
 									<tr>
-										<th>6:00pm - 6:15pm</th>
+										<th>6:15pm - 6:30pm</th>
 										<th><h4>Q & A</h4></th>
 									</tr>
 								</tbody>
