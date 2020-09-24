@@ -8,7 +8,6 @@
 			<strong>There are a few seats available for the pre-conference classes.  Register for one of these classes now!</strong><br>
 			<strong style="color: red">Everyone registered for the Pre-Conference Classes will automatically receive SharkFest conference registration.<br></strong></h4><br>
 	    <div class="">
-			<a target="_blank" class="front-button" href="https://cvent.me/87ebqv"><h4>SharkFest Waiting List</h4></a>
 			<a target="_blank" class="front-button" href="https://cvent.me/Yg5oZ5"><h4>Pre-Conference Registration</h4></a>
 		</div>
 		<h4>Please note that SharkFest'20 Virtual pre-conference class and sessions times are Pacific Daylight Time.</h4>
