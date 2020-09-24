@@ -25,7 +25,7 @@
                                 <img src="img/sponsors/endace_big.png" />
                             </a>
                             <p><strong>Endace’s scalable, open packet-capture platform provides network-wide packet recording at speeds of 100Gbps and beyond. With fast, centralized search, powerful data-mining and the ability to integrate with, and host, security and performance monitoring solutions the open EndaceProbe platform puts definitive packet evidence right at your fingertips.</p>
-                            <p>Find out why Cisco, Palo Alto Networks, IBM, Splunk, Gigamon, Darktrace and many others partner with Endace to provide 100% accurate Network Recording at <a target="_blank" href="https://www.endace.com">www.endace.com</a> or follow Endace on <a target="_blank" href="https://twitter.com/endace">Twitter</a>, <a target="_blank" href="https://www.linkedin.com/company/endace">LinkedIn</a> and <a target="_blank" href="https://www.youtube.com/user/EndaceVision">Youtube.</p>
+                            <p>Find out why Cisco, Palo Alto Networks, IBM, Splunk, Gigamon, Darktrace and many others partner with Endace to provide 100% accurate Network Recording at <a target="_blank" href="https://www.endace.com">www.endace.com</a> or follow Endace on <a target="_blank" href="https://twitter.com/endace">Twitter</a>, <a target="_blank" href="https://www.linkedin.com/company/endace">LinkedIn</a> and <a target="_blank" href="https://www.youtube.com/user/EndaceVision">Youtube</a>.</p>
                     </div>
                     <div class="col-lg-12 clear-both sponsor-margin-top sponsor-padding-bottom">
                             <a target="_blank" href="https://fmad.io/">
