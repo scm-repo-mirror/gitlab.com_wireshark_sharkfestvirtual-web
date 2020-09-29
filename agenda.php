@@ -486,8 +486,8 @@
 									<tr>
 										<th>3:45pm - 4:45pm</th>
 										<th><img src="img/littlefin.png"><img src="img/littlefin.png">
-											<h4>22: Enterprise packet capture using a distributed Wireshark environment</h4>
-											<p>Instructor: <a href="bios/erick-powell.php">Erick Powell</a></p>					
+											<h4>22: Introduction to WAN Optimization</h4>
+											<p>Instructor: <a href="bios/erick-powell.php">John Pittle</a></p>					
 										</th>
 									</tr>
 									<tr>
