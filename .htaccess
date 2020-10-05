@@ -15,5 +15,4 @@ AuthType Basic
 AuthName "Protected Agenda Page"
 AuthUserFile /web/staging.sharkfestvirtual.wireshark.org/docroot/htpswd/.htpasswd
 require valid-user
-ErrorDocument 401 "Authorisation Required"
 </FilesMatch>
