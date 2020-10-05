@@ -12,7 +12,5 @@ RewriteRule ^([^\.]+)$ $1.php [NC,L]
 
 <FilesMatch "agenda-protected.php">
 AuthType Basic
-AuthName "Protected Agenda Page"
-AuthUserFile /Users/angelospampinato/Development/sharkfest/sfv/htpswd/.htpasswd
 require valid-user
 </FilesMatch>
