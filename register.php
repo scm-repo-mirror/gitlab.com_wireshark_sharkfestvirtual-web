@@ -224,7 +224,7 @@
 					    </tr>
 					    <tr>
 					      <th scope="row">Dates & Time</th>
-					      <th>Oct 12-13, 2020, 9am - 5pm</th>
+					      <th>Oct 12-13, 2020, 8am - 5pm</th>
 					    </tr>
 					    <tr>
 					      <th scope="row">Location</th>
@@ -312,7 +312,7 @@
 					    </tr>					    
 					    <tr>
 					      <th scope="row">Dates & Time</th>
-					      <th>Oct 14, 2020, 9am - 5pm</th>
+					      <th>Oct 14, 2020, 8am - 5pm</th>
 					    </tr>
 					    <tr>
 					      <th scope="row">Location</th>
@@ -405,7 +405,7 @@
 					    </tr>					    
 					    <tr>
 					      <th scope="row">Dates & Time</th>
-					      <th>Oct 14, 2020, 9am - 5pm</th>
+					      <th>Oct 14, 2020, 8am - 5pm</th>
 					    </tr>
 					    <tr>
 					      <th scope="row">Location</th>
