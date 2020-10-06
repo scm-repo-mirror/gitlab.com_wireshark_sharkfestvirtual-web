@@ -19,7 +19,7 @@
                     </div>
                     <h2 class="lower-sponsor-header" style="">Angel Shark Sponsor</h2>
                     <div class="col-lg-12 clear-both sponsor-margin-top sponsor-padding-bottom">
-                            <a target="_blank" href="https://http://www.endace.com/">
+                            <a target="_blank" href="https://www.endace.com/">
                                 <img src="img/sponsors/endace_big.png" />
                             </a>
                             <p><strong>Endace</strong>’s scalable, open packet-capture platform provides network-wide packet recording at speeds of 100Gbps and beyond. With fast, centralized search, powerful data-mining and the ability to integrate with, and host, security and performance monitoring solutions the open EndaceProbe platform puts definitive packet evidence right at your fingertips.</p>

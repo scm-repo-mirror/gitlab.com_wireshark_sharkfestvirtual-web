@@ -368,7 +368,7 @@
 								<th>11:00am - 12:00pm</th>
 								<th><img src="img/littlefin.png">
 									<img src="img/littlefin.png">		
-									<h4>15: TLS Debugging (title subject to change)</h4>
+									<h4>15: TLS decryption examples</h4>
 									<p>Instructor: <a href="bios/peter-wu">Peter Wu</a></p>
 								</th>
 							</tr> 
