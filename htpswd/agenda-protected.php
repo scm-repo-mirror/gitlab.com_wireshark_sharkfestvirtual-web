@@ -4,7 +4,7 @@
 <div class="row grid-row reg-row">
 	<div class="col-lg-7 col-centered index-text">
 	    <div class="">
-	        <a class="front-button" href="assets/SharkFest20Agenda.pdf"><h4>Conference Agenda PDF</h4></a>
+	        <a class="front-button" href="../assets/SharkFest20Agenda.pdf"><h4>Conference Agenda PDF</h4></a>
 	        <h4>Please note that SharkFest'20 Virtual pre-conference class and sessions times are Pacific Daylight Time.</h4>
 	    </div>
 	</div>
@@ -15,154 +15,11 @@
 		<div class="col-md-10 col-centered">
 			<div class="row schedule-lvl1">
 				<ul class="nav nav-pills nav-justified schedule">
-				    <li class="active"><a data-toggle="pill" href="#tab-first"><h4>Day 01<br><span>10.12.2020</span></h4></a></li>
-				    <li><a data-toggle="pill" href="#tab-second"><h4>Day 02<br><span>10.13.2020</span></h4></a></li>
-				    <li><a data-toggle="pill" href="#tab-third"><h4>Day 03<br><span>10.14.2020</span></h4></a></li>
-				    <li><a data-toggle="pill" href="#tab-fourth"><h4>Day 04<br><span>10.15.2020</span></h4></a></li>
-				    <li><a data-toggle="pill" href="#tab-fifth"><h4>Day 05<br><span>10.16.2020</span></h4></a></li>
+				    <li class="active"><a data-toggle="pill" href="#tab-fourth"><h4>Day 01<br><span>10.15.2020</span></h4></a></li>
+				    <li><a data-toggle="pill" href="#tab-fifth"><h4>Day 02<br><span>10.16.2020</span></h4></a></li>
 				 </ul>
 			</div>
 			<div class="tab-content">
-				<div id="tab-first" class="table-responsive container tab-pane fade in active">
-					<div class="tab-content lvl2">
-						<ul class="nav nav-pills nav-justified schedule">
-						    <li class="active"><a data-toggle="pill" href="#lvl1-tab-first"><h4>Pre-Conference Class I: Troubleshooting with Wireshark - Core Skills</h4>
-						    	<p>(Zoom)</p></a></li>
-						 </ul>
-						<div id="lvl1-tab-first" class="table-responsive container tab-pane fade in active">
-							<table class="schedule-table table">
-								<tbody>
-									<!-- <tr>
-										<th>8:00am - 9:00am</th>
-										<th><h4>Check-in & Badge Pick up </h4>
-											<p>(Registration Table, Baise Ballroom Foyer)</p>
-										</th>
-									</tr>
-									<tr>
-										<th>8:00am - 9:00am</th>
-										<th><h4>Breakfast (Basie C/C1)</h4></th>
-									</tr> -->
-									<tr>
-										<th>8:00am - 5:00pm</th>
-										<th><h4>Class in session (with breaks)</h4></th>
-										
-									</tr>
-									<!-- <tr>
-										<th>12:00pm - 1:00pm</th>
-										<th><h4>LUNCH  (Basie C/C1)</h4></th>
-									</tr>
-									<tr>
-										<th>1:00pm - 5:00pm</th>
-										<th><h4>Class in session (with afternoon breaks)	 </h4></th>
-										
-									</tr> -->
-								</tbody>
-							</table>
-						</div>
-					</div>
-				</div>
-				<div id="tab-second" class="tab-pane fade table-responsive container">
-					<div class="tab-content lvl2">
-						<ul class="nav nav-pills nav-justified schedule">
-						    <li class="active"><a data-toggle="pill" href="#lvl2-tab-first"><h4>Pre-Conference Class I: Troubleshooting with Wireshark - Core Skills</h4>
-						    	<p>(Zoom)</p></a></li>
-						 </ul>
-						<div id="lvl2-tab-first" class="table-responsive container tab-pane fade in active">
-							<table class="schedule-table table">
-								<tbody>
-									<!-- <tr>
-										<th>8:00am - 9:00am</th>
-										<th><h4>Check-in & Badge Pick up </h4>
-											<p>(Registration Table, Baise Ballroom Foyer)</p>
-										</th>
-									</tr>
-									<tr>
-										<th>8:00am - 9:00am</th>
-										<th><h4>Breakfast (Basie C/C1)</h4></th>
-									</tr> -->
-									<tr>
-										<th>8:00am - 5:00pm</th>
-										<th><h4>Class in session (with breaks)</h4></th>
-										
-									</tr>
-									<!-- <tr>
-										<th>12:00pm - 1:00pm</th>
-										<th><h4>LUNCH  (Basie C/C1)</h4></th>
-									</tr>
-									<tr>
-										<th>1:00pm - 5:00pm</th>
-										<th><h4>Class in session (with afternoon breaks)	 </h4></th>
-										
-									</tr> -->
-								</tbody>
-							</table>
-						</div>
-					</div>
-				</div>
-				<div id="tab-third" class="tab-pane fade table-responsive container">
-					<div class="tab-content lvl2">
-						<ul class="nav nav-pills nav-justified schedule">
-						    <li class="active"><a data-toggle="pill" href="#lvl22-tab-first"><h4>Pre-Conference Class II: Wireshark Profiles - How to Analyze Trace Files Faster and Easier</h4>
-						    	<p>(Zoom 1)</p></a></li>
-					    	<li class="active"><a data-toggle="pill" href="#lvl22-tab-second"><h4>Pre-Conference Class III: SSL/TLS Troubleshooting with Wireshark</h4>
-						    	<p>(Zoom 2)</p></a></li>
-						 </ul>
-						 <div id="lvl22-tab-first" class="table-responsive container tab-pane fade in active">
-							<table class="schedule-table table">
-								<tbody>
-									<!-- <tr>
-										<th>8:00am - 9:00am</th>
-										<th><h4>Breakfast (Basie C/C1)</h4></th>
-									</tr> -->
-									<tr>
-										<th>8:00am - 5:00pm</th>
-										<th>
-											<h4>Class in session (with breaks)</h4>
-											
-										</th>
-
-									</tr>
-									<!-- <tr>
-										<th>12:00pm - 1:00pm</th>
-										<th><h4>LUNCH (Basie C/C1) </h4></th>
-									</tr>
-									<tr>
-										<th>1:00pm - 5:00pm</th>
-										<th><h4>Class in session (with afternoon breaks)</h4></th>
-										
-									</tr> -->
-								</tbody>
-							</table>
-						</div>
-						<div id="lvl22-tab-second" class="table-responsive container tab-pane fade">
-							<table class="schedule-table table">
-								<tbody>
-									<!-- <tr>
-										<th>8:00am - 9:00am</th>
-										<th><h4>Breakfast (Basie C/C1)</h4></th>
-									</tr> -->
-									<tr>
-										<th>8:00am - 5:00pm</th>
-										<th>
-											<h4>Class in session (with breaks)</h4>
-											
-										</th>
-
-									</tr>
-									<!-- <tr>
-										<th>12:00pm - 1:00pm</th>
-										<th><h4>LUNCH (Basie C/C1) </h4></th>
-									</tr>
-									<tr>
-										<th>1:00pm - 5:00pm</th>
-										<th><h4>Class in session (with afternoon breaks)</h4></th>
-										
-									</tr> -->
-								</tbody>
-							</table>
-						</div>
-					</div>
-				</div>
 				<div id="tab-fourth" class="tab-pane fade table-responsive container">
 					<div class="tab-content lvl2">
 						<ul class="nav nav-pills nav-justified schedule">
@@ -177,7 +34,7 @@
 										<th>
 											<h4 style="color: #ce8c19">Keynote: Latest Wireshark Developments & Road Map</h4>
 											<p>Instructors: <a href="bios/gerald-combs">Gerald Combs</a> & Friends</p>
-                                            <p><a href="">Open Zoom</a></p>
+                                            <p><a href="https://riverbed.zoom.us/j/93296150561?pwd=NmMrOWhhb2FSci9hcDRLZkZWSC84UT09">Open Zoom</a></p>
 										</th>
 									</tr>
 									<tr>
@@ -364,7 +221,7 @@
 							<tr>
 								<th>8:00am - 9:00am</th>
 								<th><h4>Keynote: Vern Paxson, Professor of EECS, UC Berkeley/ Chief Scientist, Corelight, Inc.</h4></th>
-                                <p><a href="https://riverbed.zoom.us/j/96781775971?pwd=enc5UDBqdFhUWkdicEhDUk9MZXNYdz09">Zoom Link</a></p>
+                                <p><a href="https://riverbed.zoom.us/j/96781775971?pwd=enc5UDBqdFhUWkdicEhDUk9MZXNYdz09">Open Zoom</a></p>
 							</tr>
 							<tr>
 								<th>9:30am - 10:30am</th>
@@ -385,7 +242,7 @@
 									<img src="../img/littlefin.png">		
 									<h4>15: TLS Debugging (title subject to change)</h4>
 									<p>Instructor: <a href="bios/peter-wu">Peter Wu</a></p>
-                                    <p><a href="">Open Zoom</a></p>
+                                    <p><a href="https://riverbed.zoom.us/j/92134543504?pwd=OGhNN3pSYmxwQVdib2VDY1lhZmdxUT09">Open Zoom</a></p>
 								</th>
 							</tr> 
 							<tr>
