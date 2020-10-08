@@ -15,12 +15,12 @@
 		<div class="col-md-10 col-centered">
 			<div class="row schedule-lvl1">
 				<ul class="nav nav-pills nav-justified schedule">
-				    <li class="active"><a data-toggle="pill" href="#tab-first"><h4>Day 01<br><span>10.15.2020</span></h4></a></li>
+				    <li class="active"><a data-toggle="pill" href="#tab-fourth"><h4>Day 01<br><span>10.15.2020</span></h4></a></li>
 				    <li><a data-toggle="pill" href="#tab-fifth"><h4>Day 02<br><span>10.16.2020</span></h4></a></li>
 				 </ul>
 			</div>
 			<div class="tab-content">
-				<div id="tab-first" class="tab-pane fade table-responsive container">
+				<div id="tab-fourth" class="tab-pane fade table-responsive container active in">
 					<div class="tab-content lvl2">
 						<ul class="nav nav-pills nav-justified schedule">
 						    <li class="active"><a data-toggle="pill" href="#lvl23-tab-first"><h4>Zoom 1</h4></a></li>
