@@ -1,6 +1,9 @@
 <?php include($_SERVER[DOCUMENT_ROOT] . "/header.php"); ?>
 
 <div class="text-centered">
+    <div class="sponsor-site-message">
+        <p>Visit <a href="https://sharkfestsponsors.wireshark.org">https://sharkfestsponsors.wireshark.org</a> to learn more about the SharkFest'20 Virtual sponsors!</p>
+    </div>
     <section id="main-content">
         <div class="container">
         	<div class="row sponsors-page about-container">
@@ -78,9 +81,9 @@
                         <div class="grid-cell">
                           <div class="sponsor-list">
                             <div class="sponsor-imgs">
-                                <h4>Sponsor Interviews</h4>
+                                <h4>Sponsor Videos</h4>
                                 <div class="responsive-iframe">
-                                    <iframe width="560" height="315" src="https://www.youtube.com/embed/videoseries?list=PLz_ZpPUgiXqOTlBn_W0x3tFstX6A0BY_6" frameborder="0" allowfullscreen></iframe>
+                                    <iframe width="560" height="315" src="https://www.youtube.com/embed/videoseries?list=PLz_ZpPUgiXqMAuchvaE4MH3Uy6X2oAir5" frameborder="0" allowfullscreen></iframe>
                                 </div>
                             </div>
                           </div>
