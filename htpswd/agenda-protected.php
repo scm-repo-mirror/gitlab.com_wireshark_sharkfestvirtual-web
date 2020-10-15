@@ -154,7 +154,7 @@
 										<th>12:45pm - 1:45pm</th>
 										<th><img src="../img/littlefin.png">
 										<img src="../img/littlefin.png">
-											<h4>06: <h4>06: Packets! Wait... What? A very improvised last-minute Wireshark talk about things you can find in pcap files that are funny, interesting or weird. I don't know. Let's find out together</h4></h4>
+											<h4>06: Packets! Wait... What? A very improvised last-minute Wireshark talk about things you can find in pcap files that are funny, interesting or weird. I don't know. Let's find out together</h4></h4>
 											<p>Instructor: <a href="bios/jasper-bongertz">Jasper Bongertz</a></p>
                                             <p><a href="https://riverbed.zoom.us/j/93395671640?pwd=L00velZETE5hcllmWU9QWk1EenVZZz09">Open Zoom</a></p>
 										</th>
