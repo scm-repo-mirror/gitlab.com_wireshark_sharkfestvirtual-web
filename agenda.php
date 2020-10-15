@@ -288,10 +288,8 @@
 										<th>12:45pm - 1:45pm</th>
 										<th><img src="img/littlefin.png">
 										<img src="img/littlefin.png">
-										<img src="img/littlefin.png">
-										<img src="img/littlefin.png">
-											<h4>06: Back to the Packet Trenches</h4>
-											<p>Instructor: <a href="bios/hansang-bae">Hansang Bae</a></p>
+											<h4>06: Packets! Wait... What? A very improvised last-minute Wireshark talk about things you can find in pcap files that are funny, interesting or weird. I don't know. Let's find out together</h4>
+											<p>Instructor: <a href="bios/jasper-bongertz">Jasper Bongertz</a></p>
 										</th>
 									</tr>
 									
