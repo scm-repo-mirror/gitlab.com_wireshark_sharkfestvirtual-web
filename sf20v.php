@@ -28,7 +28,7 @@
                                     <h4><strong>What's New with Wireshark?</a></strong><br/>
                                     Gerald Combs, Sake Blok, and Roland Knall</h4>
                                 </div>
-                                <div class="retro-vid-wrapper">
+                                <!-- <div class="retro-vid-wrapper">
                                     <div class="responsive-iframe">
                                         <iframe width="560" height="315" src="https://www.youtube.com/embed/bafqVHBT2sA" frameborder="0" allowfullscreen></iframe>
                                     </div>
@@ -36,7 +36,7 @@
                                     <h4><strong>A Bit About Zeek and Spicy</strong><br/>
                                     Chris Sanders</h4>
                                 </div>  
-   
+    -->
                             <h3 class="post-title2"><strong>Tuesday Classes</strong></h3>
                             <ul style="list-style:none;">
                                 <li>01: <a href="/assets/presentations20/01.zip">BACNet and Wireshark for Beginners</a> by Werner Fischer</li>
