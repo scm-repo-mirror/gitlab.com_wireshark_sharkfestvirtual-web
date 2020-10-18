@@ -1,0 +1,155 @@
+<?php include($_SERVER[DOCUMENT_ROOT] . "/header.php"); ?>
+<div class="container grid-container" id="main-container">
+    <!-- Content area -->
+    <section id="main-content">
+        <div class="content-area retrospective-page post-excerpt">
+            <!-- PAGE BLOG -->
+            <section class="page-section with-sidebar sidebar-right">
+            <div class="container">
+            <div class="row">
+
+            <!-- Content -->
+            <section id="content" class="content col-sm-7 col-md-8">
+
+                <article class="post-wrap" data-animation="fadeInUp" data-animation-delay="100">
+                    <div class="post-header">
+                        
+                        <div class="post-meta">
+      
+                        </div>
+                    </div>
+                    <div class="post-body">
+                        <div class="post-excerpt">
+                            <h3 class="post-title2"><strong>Keynote Presentations</strong></h3>
+                                <div class="retro-vid-wrapper">
+                                     <div class="responsive-iframe">
+                                        <iframe width="560" height="315" src="https://www.youtube.com/embed/2Q0juwavIzU" frameborder="0" allowfullscreen></iframe>
+                                    </div>
+                                    <h4><strong>What's New with Wireshark?</a></strong><br/>
+                                    Gerald Combs, Sake Blok, and Roland Knall</h4>
+                                </div>
+                                <div class="retro-vid-wrapper">
+                                    <div class="responsive-iframe">
+                                        <iframe width="560" height="315" src="https://www.youtube.com/embed/bafqVHBT2sA" frameborder="0" allowfullscreen></iframe>
+                                    </div>
+                                    
+                                    <h4><strong>A Bit About Zeek and Spicy</strong><br/>
+                                    Chris Sanders</h4>
+                                </div>  
+   
+                            <h3 class="post-title2"><strong>Tuesday Classes</strong></h3>
+                            <ul style="list-style:none;">
+                                <li>01: <a href="/assets/presentations20/01.zip">BACNet and Wireshark for Beginners</a> by Werner Fischer</li>
+                                <ul>
+                                    <li class="presVideo"><a href="https://youtu.be/QxCMxXjqkyA" title="Presentation video on YouTube" target="_blank">Presentation Video</a></li>
+                                </ul>
+                                <li>02: <a href="/assets/presentations20/02.pdf">Going down the retransmission hole</a> by Sake Blok</li>
+                                <ul>
+                                    <li class="presVideo"><a href="https://youtu.be/YupQjxPyuUQ" title="Presentation video on YouTube" target="_blank">Presentation Video</a></li>
+                                </ul>
+                            <li>03: IPv6 security assessment tools (aka IPv6 hacking tools) by Graham Bloice</li>
+
+                            <li>04: Improving packet capture in the DPDK by Stephen Hemminger</li>
+              
+                            <li>05: <a href="/assets/presentations20/05.pptx">Kismet and Wireless Security 101</a> by Mike Kershaw</li>
+
+                            <li>06: Packets! Wait... What? A very improvised last-minute Wireshark talk about things you can find in pcap files that are funny, interesting or weird. I don't know. Let's find out together by Jasper Bongertz</li>
+
+                            <li>07: TLS encryption and decryption: What every IT engineer should know about TLS by Ross Bagurdes</li>
+                            
+                            <li>08: Why an Enterprise Visibility Platform is critical for effective Packet Analysis? by Keval Shah</li>
+
+                            <li>09: <a href="/assets/presentations20/09.zip">Troubleshooting Cloud Network Outages by</a> Chris Hull</li>
+                            
+                            <li>10: <a href="/assets/presentations20/10.zip">TCP SACK overview & impact on performance (subject to change)</a> by John Pittle</li>
+
+                            <li>11: <a href="/assets/presentations20/11.zip">Automation TIPS & tricks Using Wireshark/tshark in Windows</a> by Megumi Takeshita</li>
+
+                            <li>12: How Long is a Packet? And Does it Really Matter? by Stephen Donnelly</li>
+  
+                            <li>13: Make the bytes speak to you by Roland Knall</li>
+
+                            <li>14: <a href="/assets/presentations20/14.zip">USB Analysis 101</a> by Tomasz Moń</li> 
+
+                            </ul>
+
+                            <h3 class="post-title2"><strong>Wednesday Classes</strong></h3>
+                            <ul style="list-style:none;">
+                            <li>15: TLS decryption examples by Peter Wu</li>
+
+                            <li>16: The Packet Doctors are in! Packet trace examinations with the experts by Drs. Blok, Greer Landström, Rogers</li> 
+
+                            <li>17: Analyzing Honeypot Traffic by Tom Peterson</li>
+                           
+                            <li>18: Intrusion Analysis and Threat Hunting with Suricata by Josh Stroschein and Jack Mott</li>
+
+                            <li>19: The Other Protocols (used in LTE) by Mark Stout</li>
+
+                            <li>20: <a href="/assets/presentations20/20.pdf">Practical Signature Development for Open Source IDS</a> by Jason Williams and Jack Mott</li>
+
+                            <li>21: <a href="/assets/presentations20/21.pptx">Ostinato - craft packets, generate traffic</a> by Srivats P</li>
+
+                            <li>22: Introduction to WAN Optimization by John Pittle</li> 
+
+                            <li>23: Solving Real World Case Studies by Kary Rogers</li>
+
+                            <li>24: Analyzing 802.11 Powersave Mechanisms with Wireshark by George Cragg</li>
+                        </div>
+                    </div>
+                    
+                </article>
+
+            </section>
+            <!-- Content -->
+
+            <hr class="page-divider transparent visible-xs"/>
+
+            <!-- Sidebar -->
+            <aside id="sidebar" class="sidebar col-sm-5 col-md-4">
+                <div class="background-blue front-column1">
+                    <div class="grid-cell">
+                        <h4 class="widget-title">A Word of Thanks</h4>
+                        <p>SharkFest'20 Virtual proved to be a blazing success thanks to the generous, giving community in attendance. Particular thanks to Gerald Combs and his merry band of core developers for inspiring the many first-time participants by opening with a keynote that illuminated the 20+ year history of the project, to instructors who selflessly donated time and wisdom to educate and mentor participants, to sponsors who so generously provided the resources to make the conference possible, and to a staff and volunteer crew who once again went overboard in making the conference as smooth and pleasant an experience as possible for attendees!</p>
+                    </div>
+                </div>
+                    
+                <div class="background-blue front-column1">
+                    <div class="grid-cell">
+                        <div class="sponsor-list">
+                            <div class="sponsor-imgs">
+                                    <h4>Sponsor Videos</h4>
+                                    <div class="retro-vid-wrapper">
+                                        <div class="responsive-iframe">
+                                            <iframe width="560" height="315" src="https://www.youtube.com/embed/videoseries?list=PLz_ZpPUgiXqMAuchvaE4MH3Uy6X2oAir5" frameborder="0" allowfullscreen></iframe>
+                                        </div>
+                                    </div>
+                                    <h4>Host Sponsor</h4>
+                                    <a href="http://www.riverbed.com/" target="_blank"><img class="sponsors" src="img/sponsors/riverbed.png"></a>
+
+                                    <h4>Angel Shark Sponsors</h4>
+                                    <a href="https://www.gnet-inc.com/" target="_blank"><img class="sponsors" src="img/sponsors/gnet.png"></a>
+                                    <a href="https://www.endace.com/" target="_blank"><img class="sponsors" src="img/sponsors/endace_big.png"></a>
+                                    <a href="https://www.gigamon.com/" target="_blank"><img class="sponsors" src="img/sponsors/gigamon-new-big.jpg"></a>
+                                    <a href="https://www.fmad.io/" target="_blank"><img class="sponsors" src="img/sponsors/fmadio.jpg"></a>
+                                    <a href="https://veelong.com/" target="_blank"><img class="sponsors" src="img/sponsors/veelong.png"></a>
+                                
+                                    <h4>Honorary Sponsors</h4>
+                                    <a href="http://www.lovemytool.com/" target="_blank"><img class="sponsors" src="img/sponsors/lovemtytool_Logo.png"></a>
+                            </div>
+                                                        
+                        </div>
+                    </div>
+                </div>
+            </aside>
+            </div>
+            </section>
+            <!-- /PAGE BLOG -->
+
+        </div>
+        <!-- /Content area -->
+    </section>
+</div>
+    <?php include($_SERVER[DOCUMENT_ROOT] . "/footer.php"); ?>
+
+
+

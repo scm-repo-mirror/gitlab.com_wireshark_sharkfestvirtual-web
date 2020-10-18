@@ -64,7 +64,7 @@
                                 <li><a href="/agenda">Agenda</a></li>
                                 <li><a href="/about#why-attend">Why Attend</a></li>
                                 <!-- <li><a href="/first-time">First Time Attendees</a></li> -->
-                                <li><a href="/register">Register</a></li>                  
+                                <!-- <li><a href="/register">Register</a></li>                   -->
                                 <!-- <li><a href="/lodging">Lodging</a></li> -->
                                 <!--<li><a href="/shuttle">Shuttle</a></li>-->
                              </ul>
@@ -80,17 +80,17 @@
                             <a href="/shop">Merch</a>
                         </li>
                         <li>
-                            <a target="_blank" href="https://sharkfestus.wireshark.org/retrospective">Retrospective</a>
+                            <a target="_blank" href="/retrospective">Retrospective</a>
                         </li>
                         <!-- <li>
                             <a href="/speakerapp">Speaker Application</a>
                         </li> -->
-                        <li>
+                        <!-- <li>
                             <div class="header-button-front">
                                 <a class="header-button" href="/register"><h4>Register Now</h4></a>
                             </div>
                         </li>
-                        
+                         -->
                     </ul>
                 </div>
                 <!-- /.navbar-collapse -->

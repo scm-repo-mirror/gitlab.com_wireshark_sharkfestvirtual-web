@@ -7,7 +7,6 @@
 body {
     margin-top: 155px; /* Required margin for .navbar-fixed-top. Remove if using .navbar-static-top. Change if height of navigation changes. */
     letter-spacing: 2px;
-    
 }
 
 .header {width: 100%;
@@ -870,7 +869,7 @@ text-align: center; }
 .sponsor-padding-bottom {padding-bottom: 3px;}
 
 /* RETROSPECTIVE CSS */
-.retro-container {margin-top: 30px;}
+.retro-container {margin-top: 5rem;}
 
 .retro-text {color:white;}
 .retro-text h1 {margin: 0; width: 100%; position: relative; margin-top: 14px;}
