@@ -43,33 +43,56 @@
                                 <ul>
                                     <li class="presVideo"><a href="https://youtu.be/QxCMxXjqkyA" title="Presentation video on YouTube" target="_blank">Presentation Video</a></li>
                                 </ul>
+
                                 <li>02: <a href="/assets/presentations20/02.pdf">Going down the retransmission hole</a> by Sake Blok</li>
                                 <ul>
                                     <li class="presVideo"><a href="https://youtu.be/YupQjxPyuUQ" title="Presentation video on YouTube" target="_blank">Presentation Video</a></li>
                                 </ul>
-                            <li>03: IPv6 security assessment tools (aka IPv6 hacking tools) by Graham Bloice</li>
 
-                            <li>04: Improving packet capture in the DPDK by Stephen Hemminger</li>
+                                <li>03: IPv6 security assessment tools (aka IPv6 hacking tools) by Graham Bloice</li>
+                                <ul>
+                                    <li class="presVideo"><a href="https://youtu.be/yNoBIpWt-v8" title="Presentation video on YouTube" target="_blank">Presentation Video</a></li>
+                                </ul>
+
+                                <li>04: Improving packet capture in the DPDK by Stephen Hemminger</li>
+                                <ul>
+                                    <li class="presVideo"><a href="https://youtu.be/YhYZ-fGTa_s" title="Presentation video on YouTube" target="_blank">Presentation Video</a></li>
+                                </ul>
               
-                            <li>05: <a href="/assets/presentations20/05.pptx">Kismet and Wireless Security 101</a> by Mike Kershaw</li>
+                                <li>05: <a href="/assets/presentations20/05.pptx">Kismet and Wireless Security 101</a> by Mike Kershaw</li>
+                                <ul>
+                                    <li class="presVideo"><a href="https://youtu.be/z6MzIDwjUmc" title="Presentation video on YouTube" target="_blank">Presentation Video</a></li>
+                                </ul>
 
-                            <li>06: Packets! Wait... What? A very improvised last-minute Wireshark talk about things you can find in pcap files that are funny, interesting or weird. I don't know. Let's find out together by Jasper Bongertz</li>
+                                <li>06: Packets! Wait... What? A very improvised last-minute Wireshark talk about things you can find in pcap files that are funny, interesting or weird. I don't know. Let's find out together by Jasper Bongertz</li>
+                                <ul>
+                                    <li class="presVideo"><a href="https://youtu.be/S7OsIOrvCKw" title="Presentation video on YouTube" target="_blank">Presentation Video</a></li>
+                                </ul>
 
-                            <li>07: TLS encryption and decryption: What every IT engineer should know about TLS by Ross Bagurdes</li>
-                            
-                            <li>08: Why an Enterprise Visibility Platform is critical for effective Packet Analysis? by Keval Shah</li>
+                                <li>07: TLS encryption and decryption: What every IT engineer should know about TLS by Ross Bagurdes</li>
+                                <ul>
+                                    <li class="presVideo"><a href="https://youtu.be/9cAyDAbMtZY" title="Presentation video on YouTube" target="_blank">Presentation Video</a></li>
+                                </ul>
+                                
+                                <li>08: Why an Enterprise Visibility Platform is critical for effective Packet Analysis? by Keval Shah</li>
+                                <ul>
+                                    <li class="presVideo"><a href="https://youtu.be/cFGC13xUvKg" title="Presentation video on YouTube" target="_blank">Presentation Video</a></li>
+                                </ul>
 
-                            <li>09: <a href="/assets/presentations20/09.zip">Troubleshooting Cloud Network Outages by</a> Chris Hull</li>
-                            
-                            <li>10: <a href="/assets/presentations20/10.zip">TCP SACK overview & impact on performance (subject to change)</a> by John Pittle</li>
+                                <li>09: <a href="/assets/presentations20/09.zip">Troubleshooting Cloud Network Outages by</a> Chris Hull</li>
+                                
+                                <li>10: <a href="/assets/presentations20/10.zip">TCP SACK overview & impact on performance (subject to change)</a> by John Pittle</li>
+                                <ul>
+                                    <li class="presVideo"><a href="https://youtu.be/4wEDcBZb7fU" title="Presentation video on YouTube" target="_blank">Presentation Video</a></li>
+                                </ul>
 
-                            <li>11: <a href="/assets/presentations20/11.zip">Automation TIPS & tricks Using Wireshark/tshark in Windows</a> by Megumi Takeshita</li>
+                                <li>11: <a href="/assets/presentations20/11.zip">Automation TIPS & tricks Using Wireshark/tshark in Windows</a> by Megumi Takeshita</li>
 
-                            <li>12: How Long is a Packet? And Does it Really Matter? by Stephen Donnelly</li>
-  
-                            <li>13: Make the bytes speak to you by Roland Knall</li>
+                                <li>12: <a href="/assets/presentations20/12.pptx">How Long is a Packet? And Does it Really Matter?</a> by Stephen Donnelly</li>
+    
+                                <li>13: Make the bytes speak to you by Roland Knall</li>
 
-                            <li>14: <a href="/assets/presentations20/14.zip">USB Analysis 101</a> by Tomasz Moń</li> 
+                                <li>14: <a href="/assets/presentations20/14.zip">USB Analysis 101</a> by Tomasz Moń</li> 
 
                             </ul>
 
@@ -79,7 +102,7 @@
 
                             <li>16: The Packet Doctors are in! Packet trace examinations with the experts by Drs. Blok, Greer Landström, Rogers</li> 
 
-                            <li>17: Analyzing Honeypot Traffic by Tom Peterson</li>
+                            <li>17: <a href="/assets/presentations20/17.pdf">Analyzing Honeypot Traffic</a> by Tom Peterson</li>
                            
                             <li>18: Intrusion Analysis and Threat Hunting with Suricata by Josh Stroschein and Jack Mott</li>
 
@@ -87,7 +110,7 @@
 
                             <li>20: <a href="/assets/presentations20/20.pdf">Practical Signature Development for Open Source IDS</a> by Jason Williams and Jack Mott</li>
 
-                            <li>21: <a href="/assets/presentations20/21.pptx">Ostinato - craft packets, generate traffic</a> by Srivats P</li>
+                            <li>21: <a href="/assets/presentations20/21.pdf">Ostinato - craft packets, generate traffic</a> by Srivats P</li>
 
                             <li>22: Introduction to WAN Optimization by John Pittle</li> 
 
