@@ -80,7 +80,7 @@
                             <a href="/shop">Merch</a>
                         </li>
                         <li>
-                            <a target="_blank" href="/retrospective">Retrospective</a>
+                            <a href="/retrospective">Retrospective</a>
                         </li>
                         <!-- <li>
                             <a href="/speakerapp">Speaker Application</a>
