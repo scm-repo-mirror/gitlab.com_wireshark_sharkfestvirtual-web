@@ -37,7 +37,7 @@
                                     Chris Sanders</h4>
                                 </div>  
     -->
-                            <h3 class="post-title2"><strong>Tuesday Sessions</strong></h3>
+                            <h3 class="post-title2"><strong>Thursday Sessions</strong></h3>
                             <ul style="list-style:none;">
                                 <li>01: <a href="/assets/presentations20/01.zip">BACNet and Wireshark for Beginners</a> by Werner Fischer</li>
                                 <ul>
@@ -89,34 +89,34 @@
                                 <li>11: <a href="/assets/presentations20/11.zip">Automation TIPS & tricks Using Wireshark/tshark in Windows</a> by Megumi Takeshita</li>
 
                                 <li>12: <a href="/assets/presentations20/12.pptx">How Long is a Packet? And Does it Really Matter?</a> by Stephen Donnelly</li>
-    
+
+                            </ul>
+
+                            <h3 class="post-title2"><strong>Friday Sessions</strong></h3>
+                            <ul style="list-style:none;">
                                 <li>13: Make the bytes speak to you by Roland Knall</li>
 
                                 <li>14: <a href="/assets/presentations20/14.zip">USB Analysis 101</a> by Tomasz Moń</li> 
 
-                            </ul>
+                                <li>15: TLS decryption examples by Peter Wu</li>
 
-                            <h3 class="post-title2"><strong>Wednesday Sessions</strong></h3>
-                            <ul style="list-style:none;">
-                            <li>15: TLS decryption examples by Peter Wu</li>
+                                <li>16: The Packet Doctors are in! Packet trace examinations with the experts by Drs. Blok, Greer Landström, Rogers</li> 
 
-                            <li>16: The Packet Doctors are in! Packet trace examinations with the experts by Drs. Blok, Greer Landström, Rogers</li> 
+                                <li>17: <a href="/assets/presentations20/17.pdf">Analyzing Honeypot Traffic</a> by Tom Peterson</li>
+                            
+                                <li>18: Intrusion Analysis and Threat Hunting with Suricata by Josh Stroschein and Jack Mott</li>
 
-                            <li>17: <a href="/assets/presentations20/17.pdf">Analyzing Honeypot Traffic</a> by Tom Peterson</li>
-                           
-                            <li>18: Intrusion Analysis and Threat Hunting with Suricata by Josh Stroschein and Jack Mott</li>
+                                <li>19: The Other Protocols (used in LTE) by Mark Stout</li>
 
-                            <li>19: The Other Protocols (used in LTE) by Mark Stout</li>
+                                <li>20: <a href="/assets/presentations20/20.pdf">Practical Signature Development for Open Source IDS</a> by Jason Williams and Jack Mott</li>
 
-                            <li>20: <a href="/assets/presentations20/20.pdf">Practical Signature Development for Open Source IDS</a> by Jason Williams and Jack Mott</li>
+                                <li>21: <a href="/assets/presentations20/21.pdf">Ostinato - craft packets, generate traffic</a> by Srivats P</li>
 
-                            <li>21: <a href="/assets/presentations20/21.pdf">Ostinato - craft packets, generate traffic</a> by Srivats P</li>
+                                <li>22: Introduction to WAN Optimization by John Pittle</li> 
 
-                            <li>22: Introduction to WAN Optimization by John Pittle</li> 
+                                <li>23: Solving Real World Case Studies by Kary Rogers</li>
 
-                            <li>23: Solving Real World Case Studies by Kary Rogers</li>
-
-                            <li>24: Analyzing 802.11 Powersave Mechanisms with Wireshark by George Cragg</li>
+                                <li>24: Analyzing 802.11 Powersave Mechanisms with Wireshark by George Cragg</li>
                         </div>
                     </div>
                     
