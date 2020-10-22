@@ -37,7 +37,7 @@
                                     Chris Sanders</h4>
                                 </div>  
     -->
-                            <h3 class="post-title2"><strong>Tuesday Classes</strong></h3>
+                            <h3 class="post-title2"><strong>Tuesday Sessions</strong></h3>
                             <ul style="list-style:none;">
                                 <li>01: <a href="/assets/presentations20/01.zip">BACNet and Wireshark for Beginners</a> by Werner Fischer</li>
                                 <ul>
@@ -96,7 +96,7 @@
 
                             </ul>
 
-                            <h3 class="post-title2"><strong>Wednesday Classes</strong></h3>
+                            <h3 class="post-title2"><strong>Wednesday Sessions</strong></h3>
                             <ul style="list-style:none;">
                             <li>15: TLS decryption examples by Peter Wu</li>
 
