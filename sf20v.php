@@ -28,15 +28,14 @@
                                     <h4><strong>What's New with Wireshark?</a></strong><br/>
                                     Gerald Combs, Sake Blok, and Roland Knall</h4>
                                 </div>
-                                <!-- <div class="retro-vid-wrapper">
+                                <div class="retro-vid-wrapper">
                                     <div class="responsive-iframe">
-                                        <iframe width="560" height="315" src="https://www.youtube.com/embed/bafqVHBT2sA" frameborder="0" allowfullscreen></iframe>
+                                        <iframe width="560" height="315" src="https://www.youtube.com/embed/7jxvhpxAOfg" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                                     </div>
-                                    
                                     <h4><strong>A Bit About Zeek and Spicy</strong><br/>
-                                    Chris Sanders</h4>
+                                    Vern Paxson and Robin Sommer</h4>
                                 </div>  
-    -->
+   
                             <h3 class="post-title2"><strong>Thursday Sessions</strong></h3>
                             <ul style="list-style:none;">
                                 <li>01: <a href="/assets/presentations20/01.zip">BACNet and Wireshark for Beginners</a> by Werner Fischer</li>
@@ -87,36 +86,75 @@
                                 </ul>
 
                                 <li>11: <a href="/assets/presentations20/11.zip">Automation TIPS & tricks Using Wireshark/tshark in Windows</a> by Megumi Takeshita</li>
+                                <ul>
+                                    <li class="presVideo"><a href="https://youtu.be/kv97gYCMM5Q" title="Presentation video on YouTube" target="_blank">Presentation Video</a></li>
+                                </ul>
 
                                 <li>12: <a href="/assets/presentations20/12.pptx">How Long is a Packet? And Does it Really Matter?</a> by Stephen Donnelly</li>
+                                <ul>
+                                    <li class="presVideo"><a href="https://www.youtube.com/watch?v=1fU8lvr1Zds" title="Presentation video on YouTube" target="_blank">Presentation Video</a></li>
+                                </ul>
 
                             </ul>
 
                             <h3 class="post-title2"><strong>Friday Sessions</strong></h3>
                             <ul style="list-style:none;">
                                 <li>13: Make the bytes speak to you by Roland Knall</li>
+                                <ul>
+                                    <li class="presVideo"><a href="https://youtu.be/Sc9kDIidrxA" title="Presentation video on YouTube" target="_blank">Presentation Video</a></li>
+                                </ul>
 
                                 <li>14: <a href="/assets/presentations20/14.zip">USB Analysis 101</a> by Tomasz Moń</li> 
+                                <ul>
+                                    <li class="presVideo"><a href="https://youtu.be/cUljKImph4s" title="Presentation video on YouTube" target="_blank">Presentation Video</a></li>
+                                </ul>
 
                                 <li>15: TLS decryption examples by Peter Wu</li>
+                                <ul>
+                                    <li class="presVideo"><a href="https://youtu.be/v-lDEiA7JPE" title="Presentation video on YouTube" target="_blank">Presentation Video</a></li>
+                                </ul>
 
                                 <li>16: The Packet Doctors are in! Packet trace examinations with the experts by Drs. Blok, Greer Landström, Rogers</li> 
 
                                 <li>17: <a href="/assets/presentations20/17.pdf">Analyzing Honeypot Traffic</a> by Tom Peterson</li>
+                                <ul>
+                                    <li class="presVideo"><a href="https://youtu.be/aQJW3Kx56sY" title="Presentation video on YouTube" target="_blank">Presentation Video</a></li>
+                                </ul>
                             
                                 <li>18: Intrusion Analysis and Threat Hunting with Suricata by Josh Stroschein and Jack Mott</li>
+                                <ul>
+                                    <li class="presVideo"><a href="https://youtu.be/0WgyiOxCFzE" title="Presentation video on YouTube" target="_blank">Presentation Video</a></li>
+                                </ul>
 
                                 <li>19: The Other Protocols (used in LTE) by Mark Stout</li>
+                                <ul>
+                                    <li class="presVideo"><a href="https://youtu.be/cUljKImph4s" title="Presentation video on YouTube" target="_blank">Presentation Video</a></li>
+                                </ul>
 
                                 <li>20: <a href="/assets/presentations20/20.pdf">Practical Signature Development for Open Source IDS</a> by Jason Williams and Jack Mott</li>
+                                <ul>
+                                    <li class="presVideo"><a href="https://youtu.be/Y9tem2ryrbU" title="Presentation video on YouTube" target="_blank">Presentation Video</a></li>
+                                </ul>
 
                                 <li>21: <a href="/assets/presentations20/21.pdf">Ostinato - craft packets, generate traffic</a> by Srivats P</li>
+                                <ul>
+                                    <li class="presVideo"><a href="https://youtu.be/1DIs2VIT3bI" title="Presentation video on YouTube" target="_blank">Presentation Video</a></li>
+                                </ul>
 
                                 <li>22: Introduction to WAN Optimization by John Pittle</li> 
+                                <ul>
+                                    <li class="presVideo"><a href="https://youtu.be/IyvlvmdbvZM" title="Presentation video on YouTube" target="_blank">Presentation Video</a></li>
+                                </ul>
 
                                 <li>23: Solving Real World Case Studies by Kary Rogers</li>
+                                <ul>
+                                    <li class="presVideo"><a href="https://youtu.be/Iqk9waColDo" title="Presentation video on YouTube" target="_blank">Presentation Video</a></li>
+                                </ul>
 
                                 <li>24: Analyzing 802.11 Powersave Mechanisms with Wireshark by George Cragg</li>
+                                <ul>
+                                    <li class="presVideo"><a href="https://youtu.be/IFIuCHQBOfE" title="Presentation video on YouTube" target="_blank">Presentation Video</a></li>
+                                </ul>
                         </div>
                     </div>
                     
