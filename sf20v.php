@@ -48,7 +48,7 @@
                                     <li class="presVideo"><a href="https://youtu.be/YupQjxPyuUQ" title="Presentation video on YouTube" target="_blank">Presentation Video</a></li>
                                 </ul>
 
-                                <li>03: IPv6 security assessment tools (aka IPv6 hacking tools) by Graham Bloice</li>
+                                <li>03: IPv6 security assessment tools (aka IPv6 hacking tools) by Jeff Carrell</li>
                                 <ul>
                                     <li class="presVideo"><a href="https://youtu.be/yNoBIpWt-v8" title="Presentation video on YouTube" target="_blank">Presentation Video</a></li>
                                 </ul>
@@ -128,7 +128,7 @@
 
                                 <li>19: The Other Protocols (used in LTE) by Mark Stout</li>
                                 <ul>
-                                    <li class="presVideo"><a href="https://youtu.be/cUljKImph4s" title="Presentation video on YouTube" target="_blank">Presentation Video</a></li>
+                                    <li class="presVideo"><a href="https://www.youtube.com/watch?v=6n9jTYLX70s" title="Presentation video on YouTube" target="_blank">Presentation Video</a></li>
                                 </ul>
 
                                 <li>20: <a href="/assets/presentations20/20.pdf">Practical Signature Development for Open Source IDS</a> by Jason Williams and Jack Mott</li>
