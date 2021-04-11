@@ -1,4 +1,4 @@
-<?php include($_SERVER[DOCUMENT_ROOT] . "/header.php"); ?>
+<?php include($_SERVER['DOCUMENT_ROOT'] . "/header.php"); ?>
 
 <div class="container-fluid speakers-page">
 	<div class="col-sm-3">
@@ -10,4 +10,4 @@
 		 Keval has 12+ years of technical consulting and solution engineering experience in the field of enterprise networking & security, He has enjoyed architecting and transforming businesses.</p>
 	</div>
 </div>
-<?php include($_SERVER[DOCUMENT_ROOT] . "/footer.php"); ?>
+<?php include($_SERVER['DOCUMENT_ROOT'] . "/footer.php"); ?>

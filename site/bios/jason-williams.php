@@ -1,4 +1,4 @@
-<?php include($_SERVER[DOCUMENT_ROOT] . "/header.php"); ?>
+<?php include($_SERVER['DOCUMENT_ROOT'] . "/header.php"); ?>
 
 <div class="container-fluid speakers-page">
 	<div class="col-sm-3">
@@ -10,4 +10,4 @@
 		Jason is a security researcher with global enterprise experience in detecting, hunting and remediating threats with open source technologies. Primarily focusing on network communications, Jason has written thousands of commercial and community Suricata rules for Emerging Threats to help defenders protect their networks.</p>
 	</div>
 </div>
-<?php include($_SERVER[DOCUMENT_ROOT] . "/footer.php"); ?>
+<?php include($_SERVER['DOCUMENT_ROOT'] . "/footer.php"); ?>

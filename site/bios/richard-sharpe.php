@@ -1,4 +1,4 @@
-<?php include($_SERVER[DOCUMENT_ROOT] . "/header.php"); ?>
+<?php include($_SERVER['DOCUMENT_ROOT'] . "/header.php"); ?>
 
 <div class="container-fluid speakers-page">
 	<div class="col-sm-3">
@@ -10,4 +10,4 @@
 		Richard is a long-time contributor to Wireshark who has recently started working on the 802.11 and other dissectors, including theIEEE1905 and other protocols.</p>
 	</div>
 </div>
-<?php include($_SERVER[DOCUMENT_ROOT] . "/footer.php"); ?>
+<?php include($_SERVER['DOCUMENT_ROOT'] . "/footer.php"); ?>

@@ -1,4 +1,4 @@
-<?php include($_SERVER[DOCUMENT_ROOT] . "/header.php"); ?>
+<?php include($_SERVER['DOCUMENT_ROOT'] . "/header.php"); ?>
 
 <div class="container-fluid speakers-page">
 	<div class="col-sm-3">
@@ -17,4 +17,4 @@
 		<p>Chris blogs at <a href="http://www.chrissanders.org">http://www.chrissanders.org</a>. You can learn more about Applied Network Defense athttp://www.appliednetworkdefense.com and the RTF at ><a href="http://www.ruraltechfund.org">http://www.ruraltechfund.org</a>.  </p>
 	</div>
 </div>
-<?php include($_SERVER[DOCUMENT_ROOT] . "/footer.php"); ?>
+<?php include($_SERVER['DOCUMENT_ROOT'] . "/footer.php"); ?>
